@@ -1,0 +1,9 @@
+done stay: 56.15% deadlines met
+done hot: 56.71% deadlines met
+done q:q_g05: 56.69% deadlines met
+seed=73 split=evaluation days=0..15
+policy                   deadlines %    critical %    avg resp (s)  unhandled  overtime (h)  reposition (h)  vs stay (paired, deadlines %)
+stay                     56.15 ± 6.8   29.46 ± 6.1      1668 ± 307        5.4           9.4             0.0
+hot                      56.71 ± 6.2   29.05 ± 7.3      1649 ± 306        5.3          10.1            18.0  +0.56 ± 0.69 (better 10/16 days); critical -0.41 ± 1.82
+q:q_g05                  56.69 ± 6.0   30.53 ± 6.6      1658 ± 299        5.1          10.1            16.5  +0.54 ± 0.61 (better 10/16 days); critical +1.07 ± 1.07
+(mean ± sd over days; paired: mean per-day difference ± standard error)

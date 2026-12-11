@@ -1,0 +1,47 @@
+[
+ {
+  "step": 0,
+  "deadline_pct": 58.33465224576274,
+  "critical_pct": 33.387739007205234,
+  "avg_response": 1562.270352502008,
+  "unhandled": 5.5,
+  "overtime_s": 37139.77216913921,
+  "reposition_drive_s": 0
+ },
+ {
+  "step": 48,
+  "deadline_pct": 59.033348579411516,
+  "critical_pct": 31.91185949559337,
+  "avg_response": 1548.2323828977167,
+  "unhandled": 5.375,
+  "overtime_s": 35168.190807504114,
+  "reposition_drive_s": 43072.448608392784
+ },
+ {
+  "step": 96,
+  "deadline_pct": 59.53907211626656,
+  "critical_pct": 32.71164396967584,
+  "avg_response": 1547.253886269797,
+  "unhandled": 5.5,
+  "overtime_s": 33952.1823192163,
+  "reposition_drive_s": 59916.32028470397
+ },
+ {
+  "step": 144,
+  "deadline_pct": 59.69472101913402,
+  "critical_pct": 35.20652951483966,
+  "avg_response": 1512.8563993602147,
+  "unhandled": 4.625,
+  "overtime_s": 35514.800051402206,
+  "reposition_drive_s": 56057.14737919364
+ },
+ {
+  "step": 192,
+  "deadline_pct": 59.2956451650112,
+  "critical_pct": 33.44575671959937,
+  "avg_response": 1572.035205615479,
+  "unhandled": 4.25,
+  "overtime_s": 35905.61454836852,
+  "reposition_drive_s": 56922.358490134524
+ }
+]

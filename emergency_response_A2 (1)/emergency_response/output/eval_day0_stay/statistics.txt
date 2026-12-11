@@ -1,0 +1,15 @@
+System statistics:
+* 392 incidents handled (of 395 released; 3 never assigned)
+* 30 responders used (432 dispatches, one per team member)
+* Average response time: 1307.7 s
+* Deadlines met: 64.6%
+
+Day: seed=73 split=evaluation day=0   repositioning policy: stay
+* response time = arrival of the LAST team member - incident timestamp (handled incidents)
+* deadline met  = last team member arrives <= deadline; % over ALL released incidents
+* deadlines met per priority: Critical 13/46, High 81/119, Medium 111/156, Low 50/74
+* multi-skill incidents met: 72/152
+* average time from release to dispatch decision: 968.4 s
+* overtime (work after shift end): 9.11 h
+* repositioning driving: 0.00 h, decisions {'stay': 272}
+* CSP calls 789, stopped at node limit 220

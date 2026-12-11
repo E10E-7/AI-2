@@ -1,0 +1,2 @@
+pytest>=7
+matplotlib>=3   # only needed for a2_figures.py

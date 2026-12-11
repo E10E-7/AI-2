@@ -1,0 +1,10 @@
+{'step': 0, 'deadline_pct': 58.33465224576274, 'critical_pct': 33.387739007205234, 'avg_response': 1562.270352502008, 'unhandled': 5.5, 'overtime_s': 37139.77216913921, 'reposition_drive_s': 0}
+{'step': 48, 'deadline_pct': 59.793412717622594, 'critical_pct': 32.49374364287089, 'avg_response': 1544.6601030036782, 'unhandled': 5.25, 'overtime_s': 37481.84965557311, 'reposition_drive_s': 51313.56092202868}
+{'step': 96, 'deadline_pct': 58.79011009785677, 'critical_pct': 33.18990512349986, 'avg_response': 1537.5330090560458, 'unhandled': 5.25, 'overtime_s': 37698.881183986596, 'reposition_drive_s': 46238.56048478259}
+{'step': 144, 'deadline_pct': 58.24603862538463, 'critical_pct': 34.016847762800204, 'avg_response': 1590.8512529638635, 'unhandled': 6.625, 'overtime_s': 34691.39565516127, 'reposition_drive_s': 48452.28355174442}
+{'step': 192, 'deadline_pct': 57.748005828689315, 'critical_pct': 32.23141517531854, 'avg_response': 1591.9012795283509, 'unhandled': 6.125, 'overtime_s': 36668.56510338658, 'reposition_drive_s': 45465.125463245095}
+done q:q_g05_seed1: 55.91% deadlines met
+seed=73 split=evaluation days=0..15
+policy                   deadlines %    critical %    avg resp (s)  unhandled  overtime (h)  reposition (h)  vs stay (paired, deadlines %)
+q:q_g05_seed1            55.91 ± 6.7   30.80 ± 6.1      1674 ± 322        5.6          10.2            13.3
+(mean ± sd over days; paired: mean per-day difference ± standard error)

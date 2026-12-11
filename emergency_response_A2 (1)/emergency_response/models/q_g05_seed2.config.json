@@ -1,0 +1,14 @@
+{
+ "seed": 42,
+ "train_days": 96,
+ "val_days": 24,
+ "epochs": 2,
+ "gamma": 0.5,
+ "eps_start": 0.3,
+ "eps_end": 0.02,
+ "alpha_min": 0.02,
+ "agent_seed": 2,
+ "out": "models/q_g05_seed2.json",
+ "snapshot_every": 48,
+ "training_seconds": 1027
+}

@@ -1,0 +1,263 @@
+t=      0 R1 state=(0, 0, 0, 0, 0) -> stay 
+t=      0 R4 state=(0, 0, 0, 0, 0) -> stay 
+t=      0 R5 state=(0, 0, 0, 0, 0) -> stay 
+t=      0 R6 state=(0, 0, 0, 0, 0) -> stay 
+t=      0 R7 state=(0, 0, 0, 0, 0) -> stay 
+t=      0 R11 state=(0, 1, 0, 0, 0) -> hot 
+t=      0 R14 state=(0, 1, 0, 0, 0) -> hot 
+t=      0 R15 state=(0, 1, 0, 0, 0) -> hot 
+t=      0 R16 state=(0, 1, 0, 0, 0) -> hot 
+t=      0 R17 state=(0, 1, 0, 0, 0) -> hot 
+t=      0 R20 state=(0, 1, 0, 0, 0) -> hot 
+t=      0 R21 state=(0, 2, 0, 0, 0) -> station to P1
+t=      0 R24 state=(0, 2, 0, 0, 0) -> station to P1
+t=      0 R25 state=(0, 2, 0, 0, 0) -> station to P2
+t=      0 R26 state=(0, 2, 0, 0, 0) -> station to P3
+t=      0 R27 state=(0, 2, 0, 0, 0) -> station to P1
+t=      0 R30 state=(0, 2, 0, 0, 0) -> station to P1
+t=   1381 R11 state=(0, 1, 2, 0, 0) -> hot to N52
+t=   1525 R20 state=(0, 1, 1, 0, 1) -> station to F1
+t=   1800 R7 state=(0, 0, 1, 0, 1) -> hot to N33
+t=   1800 R17 state=(0, 1, 2, 0, 1) -> station to F1
+t=   1800 R21 state=(0, 2, 2, 0, 0) -> hot to N98
+t=   1800 R26 state=(0, 2, 2, 1, 0) -> hot to N98
+t=   1800 R27 state=(0, 2, 2, 0, 0) -> hot to N52
+t=   1948 R16 state=(0, 1, 1, 0, 0) -> stay 
+t=   2015 R30 state=(0, 2, 2, 0, 1) -> stay 
+t=   2451 R25 state=(0, 2, 1, 0, 1) -> stay 
+t=   2765 R20 state=(0, 1, 1, 0, 1) -> station to F1
+t=   2960 R14 state=(0, 1, 1, 0, 0) -> stay 
+t=   3444 R24 state=(0, 2, 0, 0, 0) -> station to P1
+t=   3600 R21 state=(0, 2, 0, 0, 0) -> station to P1
+t=   3600 R26 state=(0, 2, 0, 0, 0) -> station to P3
+t=   3600 R27 state=(0, 2, 0, 0, 0) -> station to P1
+t=   3600 R2 state=(0, 0, 2, 0, 0) -> stay 
+t=   3600 R12 state=(0, 1, 1, 0, 0) -> stay 
+t=   3600 R22 state=(0, 2, 0, 0, 0) -> station to P2
+t=   3600 R28 state=(0, 2, 2, 0, 0) -> hot to N98
+t=   3775 R11 state=(0, 1, 2, 1, 1) -> stay 
+t=   3922 R25 state=(0, 2, 1, 1, 0) -> hot to N33
+t=   3997 R17 state=(0, 1, 1, 1, 0) -> stay 
+t=   4768 R16 state=(0, 1, 2, 0, 0) -> hot to N52
+t=   5220 R18 state=(0, 1, 2, 0, 0) -> hot to N33
+t=   5289 R28 state=(0, 2, 1, 1, 0) -> hot to N52
+t=   5400 R21 state=(0, 2, 2, 1, 0) -> hot to N52
+t=   5400 R27 state=(0, 2, 2, 0, 0) -> hot to N119
+t=   5400 R22 state=(0, 2, 2, 1, 0) -> hot to N119
+t=   5735 R26 state=(0, 2, 2, 1, 0) -> hot to N52
+t=   5797 R17 state=(0, 1, 2, 1, 0) -> station to F1
+t=   6055 R7 state=(0, 0, 2, 0, 1) -> station to H1
+t=   6457 R5 state=(0, 0, 1, 0, 1) -> hot to N33
+t=   6568 R16 state=(0, 1, 2, 1, 0) -> station to F3
+t=   7020 R18 state=(0, 1, 2, 0, 0) -> hot to N52
+t=   7089 R28 state=(0, 2, 0, 0, 0) -> station to P2
+t=   7183 R11 state=(0, 1, 2, 1, 0) -> station to F1
+t=   7183 R25 state=(0, 2, 1, 0, 0) -> hot to N33
+t=   7200 R21 state=(1, 2, 0, 0, 0) -> stay 
+t=   7200 R27 state=(1, 2, 0, 0, 0) -> stay 
+t=   7200 R22 state=(1, 2, 0, 0, 0) -> stay 
+t=   7200 R9 state=(1, 0, 2, 0, 1) -> station to H3
+t=   7200 R13 state=(1, 1, 2, 1, 0) -> hot to N52
+t=   7200 R19 state=(1, 1, 2, 1, 0) -> hot to N52
+t=   7200 R23 state=(1, 2, 0, 0, 0) -> stay 
+t=   7200 R29 state=(1, 2, 0, 0, 0) -> stay 
+t=   7535 R26 state=(1, 2, 0, 0, 0) -> stay 
+t=   7597 R17 state=(1, 1, 2, 1, 0) -> hot to N52
+t=   8463 R7 state=(1, 0, 2, 0, 0) -> station to H1
+t=   8632 R1 state=(1, 0, 2, 0, 0) -> station to H1
+t=   8644 R3 state=(1, 0, 2, 0, 0) -> station to H3
+t=   8730 R2 state=(1, 0, 2, 0, 0) -> station to H2
+t=   8926 R6 state=(1, 0, 2, 0, 0) -> station to H3
+t=   8951 R29 state=(1, 2, 1, 0, 0) -> stay 
+t=   9000 R21 state=(1, 2, 2, 1, 0) -> hot to F3
+t=   9000 R27 state=(1, 2, 0, 0, 0) -> stay 
+t=   9000 R22 state=(1, 2, 0, 0, 0) -> stay 
+t=   9032 R9 state=(1, 0, 1, 0, 0) -> stay 
+t=   9335 R26 state=(1, 2, 2, 1, 0) -> hot to F3
+t=   9425 R8 state=(1, 0, 1, 1, 0) -> hot to N123
+t=   9589 R23 state=(1, 2, 2, 1, 0) -> hot to F3
+t=  10138 R28 state=(1, 2, 2, 1, 0) -> hot to F3
+t=  10309 R7 state=(1, 0, 2, 0, 0) -> station to H1
+t=  10444 R3 state=(1, 0, 2, 0, 0) -> station to H3
+t=  10726 R6 state=(1, 0, 2, 0, 1) -> station to H3
+t=  10751 R29 state=(1, 2, 0, 0, 0) -> stay 
+t=  10800 R21 state=(1, 2, 0, 0, 0) -> stay 
+t=  10800 R27 state=(1, 2, 0, 0, 0) -> stay 
+t=  10800 R22 state=(1, 2, 0, 0, 0) -> stay 
+t=  10800 R4 state=(1, 0, 2, 0, 1) -> station to H1
+t=  10800 R24 state=(1, 2, 0, 0, 0) -> stay 
+t=  11330 R30 state=(1, 2, 1, 0, 1) -> hot to N123
+t=  11389 R23 state=(1, 2, 2, 1, 0) -> hot to N119
+t=  11938 R28 state=(1, 2, 2, 1, 0) -> hot to N119
+t=  12143 R7 state=(1, 0, 1, 0, 1) -> hot to N123
+t=  12207 R30 state=(1, 2, 1, 0, 1) -> hot to N123
+t=  12334 R2 state=(1, 0, 2, 1, 0) -> hot to N123
+t=  12551 R29 state=(1, 2, 0, 0, 0) -> stay 
+t=  12600 R21 state=(1, 2, 0, 0, 0) -> stay 
+t=  12600 R27 state=(1, 2, 0, 0, 0) -> stay 
+t=  12600 R22 state=(1, 2, 0, 0, 0) -> stay 
+t=  12600 R24 state=(1, 2, 0, 0, 0) -> stay 
+t=  12613 R9 state=(1, 0, 1, 1, 2) -> hot to N123
+t=  12872 R8 state=(1, 0, 1, 1, 1) -> hot to N123
+t=  13087 R3 state=(1, 0, 1, 1, 1) -> hot to N123
+t=  13125 R23 state=(1, 2, 1, 1, 0) -> hot to N119
+t=  13282 R4 state=(1, 0, 2, 1, 0) -> hot to N123
+t=  13503 R28 state=(1, 2, 2, 1, 0) -> hot to N33
+t=  13943 R7 state=(1, 0, 1, 1, 0) -> hot to N123
+t=  13955 R1 state=(1, 0, 1, 1, 0) -> hot to N123
+t=  14351 R29 state=(1, 2, 0, 0, 0) -> stay 
+t=  14400 R22 state=(2, 2, 0, 0, 0) -> stay 
+t=  14400 R24 state=(2, 2, 0, 0, 0) -> stay 
+t=  14400 R25 state=(2, 2, 2, 1, 0) -> hot to N33
+t=  14413 R9 state=(2, 0, 1, 1, 0) -> hot to N123
+t=  14672 R8 state=(2, 0, 0, 0, 0) -> station to H2
+t=  14887 R3 state=(2, 0, 2, 1, 0) -> station to H3
+t=  14925 R23 state=(2, 2, 2, 1, 0) -> hot to N33
+t=  15082 R4 state=(2, 0, 2, 0, 0) -> hot to N52
+t=  15153 R30 state=(2, 2, 2, 0, 0) -> station to P1
+t=  15303 R28 state=(2, 2, 0, 0, 0) -> stay 
+t=  15591 R25 state=(2, 2, 1, 0, 0) -> station to P2
+t=  15675 R2 state=(2, 0, 2, 0, 0) -> hot to N52
+t=  16326 R4 state=(2, 0, 1, 0, 1) -> stay 
+t=  16532 R15 state=(2, 1, 2, 0, 1) -> stay 
+t=  16634 R2 state=(2, 0, 1, 0, 1) -> stay 
+t=  16636 R9 state=(2, 0, 2, 1, 1) -> station to H3
+t=  16725 R23 state=(2, 2, 2, 0, 0) -> station to P3
+t=  16725 R18 state=(2, 1, 2, 0, 0) -> hot to N33
+t=  16832 R24 state=(2, 2, 1, 0, 1) -> hot to N119
+t=  16951 R13 state=(2, 1, 2, 1, 0) -> station to F3
+t=  16953 R30 state=(2, 2, 2, 0, 1) -> hot to N52
+t=  17103 R28 state=(2, 2, 2, 0, 0) -> station to P2
+t=  17332 R25 state=(2, 2, 1, 1, 1) -> hot to N52
+t=  18000 R6 state=(2, 0, 2, 0, 1) -> station to H3
+t=  18000 R26 state=(2, 2, 2, 0, 0) -> station to P3
+t=  18004 R4 state=(2, 0, 1, 0, 1) -> stay 
+t=  18136 R3 state=(2, 0, 1, 1, 1) -> hot to N52
+t=  18143 R30 state=(2, 2, 2, 0, 1) -> hot to N119
+t=  18652 R14 state=(2, 1, 2, 0, 1) -> stay 
+t=  19341 R9 state=(2, 0, 2, 0, 1) -> station to H3
+t=  19484 R4 state=(2, 0, 1, 0, 1) -> stay 
+t=  19915 R13 state=(2, 1, 2, 0, 0) -> hot to N123
+t=  20168 R6 state=(2, 0, 1, 1, 1) -> hot to N52
+t=  20351 R10 state=(2, 0, 1, 1, 1) -> hot to N52
+t=  20359 R16 state=(2, 1, 2, 0, 0) -> hot to F3
+t=  20534 R9 state=(2, 0, 2, 1, 1) -> station to H3
+t=  20738 R19 state=(2, 1, 2, 1, 0) -> station to F3
+t=  20834 R3 state=(2, 0, 2, 1, 0) -> station to H3
+t=  21009 R15 state=(2, 1, 2, 0, 0) -> hot to N33
+t=  21046 R20 state=(2, 1, 2, 1, 0) -> station to F1
+t=  21284 R4 state=(2, 0, 2, 0, 0) -> hot to N33
+t=  21600 R1 state=(3, 0, 1, 1, 0) -> hot to N33
+t=  21600 R5 state=(3, 0, 2, 1, 0) -> hot to N33
+t=  21600 R7 state=(3, 0, 1, 1, 0) -> hot to N33
+t=  21600 R11 state=(3, 1, 0, 0, 0) -> stay 
+t=  21600 R17 state=(3, 1, 2, 0, 0) -> hot to N52
+t=  21955 R14 state=(3, 1, 2, 1, 0) -> hot to N52
+t=  22159 R16 state=(3, 1, 2, 0, 0) -> hot to N33
+t=  22766 R15 state=(3, 1, 2, 1, 0) -> hot to N52
+t=  22766 R21 state=(3, 2, 2, 0, 0) -> hot to N52
+t=  22833 R26 state=(3, 2, 1, 1, 0) -> hot to N52
+t=  22837 R27 state=(3, 2, 0, 0, 0) -> station to P1
+t=  22837 R6 state=(3, 0, 2, 0, 0) -> hot to N98
+t=  22896 R24 state=(3, 2, 2, 1, 0) -> hot to N52
+t=  23274 R20 state=(3, 1, 1, 0, 0) -> hot to N98
+t=  23302 R30 state=(3, 2, 1, 0, 0) -> stay 
+t=  23454 R25 state=(3, 2, 2, 1, 0) -> hot to N98
+t=  23640 R11 state=(3, 1, 2, 1, 1) -> stay 
+t=  23799 R16 state=(3, 1, 1, 1, 1) -> station to F3
+t=  24432 R17 state=(3, 1, 2, 1, 1) -> stay 
+t=  24566 R21 state=(3, 2, 2, 1, 0) -> hot to N98
+t=  24633 R26 state=(3, 2, 2, 1, 0) -> hot to N98
+t=  24637 R27 state=(3, 2, 2, 1, 0) -> hot to N98
+t=  24999 R24 state=(3, 2, 1, 1, 0) -> hot to N98
+t=  25063 R25 state=(3, 2, 1, 1, 0) -> hot to N98
+t=  25200 R2 state=(3, 0, 2, 0, 0) -> hot to N98
+t=  25200 R12 state=(3, 1, 1, 1, 0) -> hot to N98
+t=  25200 R18 state=(3, 1, 1, 1, 0) -> hot to N98
+t=  25200 R22 state=(3, 2, 1, 1, 0) -> hot to N52
+t=  25200 R28 state=(3, 2, 2, 0, 0) -> hot to N33
+t=  25589 R15 state=(3, 1, 2, 1, 0) -> hot to N98
+t=  25599 R16 state=(3, 1, 2, 0, 0) -> hot to N33
+t=  25676 R26 state=(3, 2, 2, 1, 0) -> hot to N98
+t=  25887 R28 state=(3, 2, 1, 1, 1) -> station to P2
+t=  26169 R11 state=(3, 1, 2, 1, 0) -> hot to N98
+t=  26232 R17 state=(3, 1, 2, 1, 0) -> hot to N98
+t=  26281 R21 state=(3, 2, 1, 1, 0) -> hot to N98
+t=  26368 R25 state=(3, 2, 1, 1, 1) -> station to P2
+t=  26437 R27 state=(3, 2, 2, 1, 0) -> hot to N52
+t=  26520 R26 state=(3, 2, 1, 1, 0) -> hot to N98
+t=  26643 R15 state=(3, 1, 1, 0, 1) -> stay 
+t=  27645 R12 state=(3, 1, 1, 0, 1) -> stay 
+t=  27645 R6 state=(3, 0, 1, 0, 2) -> station to H3
+t=  27687 R28 state=(3, 2, 2, 1, 0) -> hot to N98
+t=  27851 R22 state=(3, 2, 1, 1, 0) -> hot to N98
+t=  27894 R11 state=(3, 1, 1, 0, 0) -> hot to N33
+t=  28038 R21 state=(3, 2, 1, 1, 0) -> hot to N98
+t=  28065 R17 state=(3, 1, 1, 0, 0) -> hot to N33
+t=  28237 R27 state=(3, 2, 2, 1, 0) -> hot to N98
+t=  28266 R15 state=(3, 1, 2, 0, 1) -> hot to N33
+t=  28320 R26 state=(3, 2, 1, 1, 0) -> hot to N98
+t=  28800 R13 state=(4, 1, 2, 0, 0) -> hot to N52
+t=  28800 R19 state=(4, 1, 2, 1, 0) -> hot to N52
+t=  28800 R23 state=(4, 2, 0, 0, 0) -> hot 
+t=  28800 R29 state=(4, 2, 0, 0, 0) -> hot 
+t=  29335 R6 state=(4, 0, 2, 0, 1) -> hot to N52
+t=  29487 R28 state=(4, 2, 0, 0, 0) -> hot 
+t=  29651 R22 state=(4, 2, 0, 0, 0) -> hot 
+t=  29838 R21 state=(4, 2, 0, 0, 0) -> hot 
+t=  30037 R27 state=(4, 2, 0, 0, 0) -> hot 
+t=  30120 R26 state=(4, 2, 0, 0, 0) -> hot 
+t=  30600 R23 state=(4, 2, 2, 0, 0) -> hot to N52
+t=  30600 R29 state=(4, 2, 0, 0, 0) -> hot 
+t=  31287 R28 state=(4, 2, 2, 1, 0) -> hot to N52
+t=  31451 R22 state=(4, 2, 0, 0, 0) -> hot 
+t=  31837 R27 state=(4, 2, 2, 0, 0) -> hot to N123
+t=  31920 R26 state=(4, 2, 2, 1, 0) -> hot to N123
+t=  31963 R12 state=(4, 1, 1, 0, 2) -> station to F2
+t=  32294 R2 state=(4, 0, 1, 0, 0) -> hot to F3
+t=  32400 R29 state=(4, 2, 2, 1, 0) -> hot to N123
+t=  32400 R30 state=(4, 2, 2, 0, 1) -> station to P1
+t=  32695 R21 state=(4, 2, 1, 1, 0) -> hot to N123
+t=  33169 R22 state=(4, 2, 1, 1, 0) -> hot to N123
+t=  33189 R7 state=(4, 0, 1, 0, 0) -> hot to F3
+t=  33249 R24 state=(4, 2, 1, 1, 1) -> stay 
+t=  33319 R1 state=(4, 0, 1, 1, 1) -> stay 
+t=  33474 R28 state=(4, 2, 2, 0, 1) -> station to P2
+t=  33637 R27 state=(4, 2, 2, 0, 0) -> hot to F3
+t=  33734 R2 state=(4, 0, 1, 0, 1) -> stay 
+t=  33734 R29 state=(4, 2, 2, 1, 0) -> hot to N123
+t=  33849 R4 state=(4, 0, 2, 1, 1) -> hot to F3
+t=  33926 R3 state=(4, 0, 1, 1, 1) -> stay 
+t=  34200 R30 state=(4, 2, 2, 1, 1) -> stay 
+t=  34369 R9 state=(4, 0, 2, 1, 1) -> hot to F3
+t=  34495 R21 state=(4, 2, 0, 0, 0) -> hot 
+t=  34633 R8 state=(4, 0, 2, 1, 1) -> hot to F3
+t=  34785 R1 state=(4, 0, 1, 1, 0) -> station to H1
+t=  34785 R7 state=(4, 0, 1, 1, 0) -> station to H1
+t=  34786 R2 state=(4, 0, 1, 1, 0) -> station to H2
+t=  34969 R22 state=(4, 2, 0, 0, 0) -> hot 
+t=  35049 R24 state=(4, 2, 0, 0, 0) -> hot 
+t=  35437 R27 state=(4, 2, 0, 0, 0) -> hot 
+t=  35534 R29 state=(4, 2, 1, 1, 0) -> hot to N123
+t=  35844 R28 state=(4, 2, 1, 0, 0) -> station to P2
+t=  35883 R24 state=(4, 2, 1, 1, 0) -> hot to N123
+t=  36000 R30 state=(5, 2, 2, 1, 0) -> hot to N52
+t=  36000 R25 state=(5, 2, 1, 1, 0) -> hot to N52
+t=  36179 R23 state=(5, 2, 1, 1, 0) -> hot to N52
+t=  36586 R2 state=(5, 0, 2, 0, 0) -> hot to N119
+t=  38403 R13 state=(5, 1, 2, 0, 0) -> hot to N33
+t=  38403 R9 state=(5, 0, 2, 0, 1) -> hot to N119
+t=  38761 R3 state=(5, 0, 1, 1, 1) -> hot to N119
+t=  39156 R8 state=(5, 0, 1, 1, 1) -> hot to N119
+t=  39180 R4 state=(5, 0, 1, 1, 1) -> hot to N119
+t=  39600 R6 state=(5, 0, 1, 1, 0) -> hot to N119
+t=  39600 R26 state=(5, 2, 2, 0, 1) -> station to P3
+t=  40203 R9 state=(5, 0, 1, 1, 0) -> hot to N119
+t=  40503 R4 state=(5, 0, 1, 1, 0) -> hot to N119
+t=  40759 R3 state=(5, 0, 2, 1, 0) -> hot to N119
+t=  41079 R13 state=(5, 1, 2, 0, 0) -> hot to F3
+t=  41497 R9 state=(5, 0, 1, 0, 0) -> hot to N119
+t=  41824 R6 state=(5, 0, 1, 1, 0) -> hot to N119
+t=  42343 R4 state=(5, 0, 1, 1, 0) -> hot to N119
+t=  42456 R25 state=(5, 2, 2, 0, 1) -> station to P2
+t=  42706 R26 state=(5, 2, 1, 0, 0) -> hot to N33

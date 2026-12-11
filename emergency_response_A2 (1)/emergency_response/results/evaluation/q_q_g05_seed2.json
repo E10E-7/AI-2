@@ -1,0 +1,722 @@
+[
+ {
+  "incidents": 395,
+  "handled": 391,
+  "unhandled": 4,
+  "deadline_met": 250,
+  "deadline_pct": 63.29113924050633,
+  "avg_response": 1300.593784858692,
+  "avg_dispatch_wait": 967.5635824595659,
+  "by_priority": {
+   "Low": [
+    48,
+    74
+   ],
+   "Medium": [
+    111,
+    156
+   ],
+   "Critical": [
+    16,
+    46
+   ],
+   "High": [
+    75,
+    119
+   ]
+  },
+  "multi_skill": [
+   76,
+   152
+  ],
+  "responders_used": 30,
+  "dispatches": 427,
+  "overtime_s": 32024.790553939398,
+  "reposition_drive_s": 50147.97820614533,
+  "decisions": {
+   "hot": 163,
+   "station": 60,
+   "stay": 48
+  },
+  "csp_calls": 793,
+  "csp_nonoptimal": 259,
+  "seed": 73,
+  "split": "evaluation",
+  "day": 0
+ },
+ {
+  "incidents": 456,
+  "handled": 451,
+  "unhandled": 5,
+  "deadline_met": 196,
+  "deadline_pct": 42.98245614035088,
+  "avg_response": 2210.0790646220526,
+  "avg_dispatch_wait": 1869.1412479110736,
+  "by_priority": {
+   "High": [
+    60,
+    131
+   ],
+   "Medium": [
+    91,
+    179
+   ],
+   "Low": [
+    30,
+    75
+   ],
+   "Critical": [
+    15,
+    71
+   ]
+  },
+  "multi_skill": [
+   67,
+   195
+  ],
+  "responders_used": 30,
+  "dispatches": 489,
+  "overtime_s": 50205.248673261594,
+  "reposition_drive_s": 43669.574682509745,
+  "decisions": {
+   "hot": 119,
+   "station": 52,
+   "stay": 47
+  },
+  "csp_calls": 913,
+  "csp_nonoptimal": 772,
+  "seed": 73,
+  "split": "evaluation",
+  "day": 1
+ },
+ {
+  "incidents": 391,
+  "handled": 391,
+  "unhandled": 0,
+  "deadline_met": 207,
+  "deadline_pct": 52.94117647058823,
+  "avg_response": 2163.702551113959,
+  "avg_dispatch_wait": 1793.552502892371,
+  "by_priority": {
+   "Medium": [
+    94,
+    151
+   ],
+   "Low": [
+    36,
+    66
+   ],
+   "Critical": [
+    20,
+    62
+   ],
+   "High": [
+    57,
+    112
+   ]
+  },
+  "multi_skill": [
+   67,
+   165
+  ],
+  "responders_used": 30,
+  "dispatches": 436,
+  "overtime_s": 40628.739455525196,
+  "reposition_drive_s": 47140.34411060839,
+  "decisions": {
+   "hot": 155,
+   "station": 53,
+   "stay": 50
+  },
+  "csp_calls": 777,
+  "csp_nonoptimal": 435,
+  "seed": 73,
+  "split": "evaluation",
+  "day": 2
+ },
+ {
+  "incidents": 403,
+  "handled": 402,
+  "unhandled": 1,
+  "deadline_met": 240,
+  "deadline_pct": 59.55334987593052,
+  "avg_response": 1752.7183363048548,
+  "avg_dispatch_wait": 1427.3264195344339,
+  "by_priority": {
+   "High": [
+    67,
+    102
+   ],
+   "Medium": [
+    113,
+    165
+   ],
+   "Low": [
+    41,
+    77
+   ],
+   "Critical": [
+    19,
+    59
+   ]
+  },
+  "multi_skill": [
+   77,
+   164
+  ],
+  "responders_used": 30,
+  "dispatches": 442,
+  "overtime_s": 31818.83244016201,
+  "reposition_drive_s": 54793.37873429346,
+  "decisions": {
+   "hot": 161,
+   "station": 57,
+   "stay": 47
+  },
+  "csp_calls": 816,
+  "csp_nonoptimal": 351,
+  "seed": 73,
+  "split": "evaluation",
+  "day": 3
+ },
+ {
+  "incidents": 426,
+  "handled": 413,
+  "unhandled": 13,
+  "deadline_met": 234,
+  "deadline_pct": 54.929577464788736,
+  "avg_response": 1882.3062993074225,
+  "avg_dispatch_wait": 1528.005070612419,
+  "by_priority": {
+   "Critical": [
+    18,
+    60
+   ],
+   "High": [
+    73,
+    127
+   ],
+   "Medium": [
+    96,
+    157
+   ],
+   "Low": [
+    47,
+    82
+   ]
+  },
+  "multi_skill": [
+   79,
+   182
+  ],
+  "responders_used": 30,
+  "dispatches": 453,
+  "overtime_s": 52866.32548389043,
+  "reposition_drive_s": 53235.98908573152,
+  "decisions": {
+   "hot": 159,
+   "station": 43,
+   "stay": 37
+  },
+  "csp_calls": 849,
+  "csp_nonoptimal": 518,
+  "seed": 73,
+  "split": "evaluation",
+  "day": 4
+ },
+ {
+  "incidents": 402,
+  "handled": 395,
+  "unhandled": 7,
+  "deadline_met": 240,
+  "deadline_pct": 59.701492537313435,
+  "avg_response": 1662.009797417747,
+  "avg_dispatch_wait": 1333.894107498312,
+  "by_priority": {
+   "High": [
+    67,
+    111
+   ],
+   "Low": [
+    47,
+    79
+   ],
+   "Medium": [
+    115,
+    163
+   ],
+   "Critical": [
+    11,
+    49
+   ]
+  },
+  "multi_skill": [
+   66,
+   159
+  ],
+  "responders_used": 29,
+  "dispatches": 429,
+  "overtime_s": 40642.95769349314,
+  "reposition_drive_s": 56864.3990581407,
+  "decisions": {
+   "hot": 187,
+   "station": 44,
+   "stay": 45
+  },
+  "csp_calls": 803,
+  "csp_nonoptimal": 330,
+  "seed": 73,
+  "split": "evaluation",
+  "day": 5
+ },
+ {
+  "incidents": 377,
+  "handled": 371,
+  "unhandled": 6,
+  "deadline_met": 196,
+  "deadline_pct": 51.9893899204244,
+  "avg_response": 1815.0158654895044,
+  "avg_dispatch_wait": 1425.8900725380236,
+  "by_priority": {
+   "Medium": [
+    84,
+    145
+   ],
+   "Low": [
+    35,
+    66
+   ],
+   "High": [
+    50,
+    97
+   ],
+   "Critical": [
+    27,
+    69
+   ]
+  },
+  "multi_skill": [
+   69,
+   166
+  ],
+  "responders_used": 30,
+  "dispatches": 413,
+  "overtime_s": 38852.55641359487,
+  "reposition_drive_s": 56428.455849978345,
+  "decisions": {
+   "hot": 148,
+   "station": 49,
+   "stay": 52
+  },
+  "csp_calls": 755,
+  "csp_nonoptimal": 338,
+  "seed": 73,
+  "split": "evaluation",
+  "day": 6
+ },
+ {
+  "incidents": 383,
+  "handled": 373,
+  "unhandled": 10,
+  "deadline_met": 216,
+  "deadline_pct": 56.39686684073107,
+  "avg_response": 1612.8298834581772,
+  "avg_dispatch_wait": 1246.7344086945345,
+  "by_priority": {
+   "High": [
+    68,
+    121
+   ],
+   "Low": [
+    33,
+    63
+   ],
+   "Medium": [
+    101,
+    149
+   ],
+   "Critical": [
+    14,
+    50
+   ]
+  },
+  "multi_skill": [
+   62,
+   156
+  ],
+  "responders_used": 30,
+  "dispatches": 411,
+  "overtime_s": 37895.060907811865,
+  "reposition_drive_s": 65826.29349157175,
+  "decisions": {
+   "hot": 155,
+   "station": 64,
+   "stay": 57
+  },
+  "csp_calls": 764,
+  "csp_nonoptimal": 324,
+  "seed": 73,
+  "split": "evaluation",
+  "day": 7
+ },
+ {
+  "incidents": 364,
+  "handled": 364,
+  "unhandled": 0,
+  "deadline_met": 207,
+  "deadline_pct": 56.86813186813187,
+  "avg_response": 1551.2883833535254,
+  "avg_dispatch_wait": 1173.1309337420623,
+  "by_priority": {
+   "High": [
+    62,
+    103
+   ],
+   "Critical": [
+    16,
+    50
+   ],
+   "Low": [
+    26,
+    55
+   ],
+   "Medium": [
+    103,
+    156
+   ]
+  },
+  "multi_skill": [
+   64,
+   147
+  ],
+  "responders_used": 30,
+  "dispatches": 400,
+  "overtime_s": 26256.370994926037,
+  "reposition_drive_s": 63500.45636017646,
+  "decisions": {
+   "hot": 171,
+   "station": 52,
+   "stay": 55
+  },
+  "csp_calls": 708,
+  "csp_nonoptimal": 218,
+  "seed": 73,
+  "split": "evaluation",
+  "day": 8
+ },
+ {
+  "incidents": 426,
+  "handled": 425,
+  "unhandled": 1,
+  "deadline_met": 233,
+  "deadline_pct": 54.694835680751176,
+  "avg_response": 1823.91315187526,
+  "avg_dispatch_wait": 1454.2039658356543,
+  "by_priority": {
+   "Critical": [
+    19,
+    63
+   ],
+   "Medium": [
+    118,
+    173
+   ],
+   "High": [
+    67,
+    118
+   ],
+   "Low": [
+    29,
+    72
+   ]
+  },
+  "multi_skill": [
+   59,
+   146
+  ],
+  "responders_used": 30,
+  "dispatches": 448,
+  "overtime_s": 38843.95933626051,
+  "reposition_drive_s": 56503.71036250014,
+  "decisions": {
+   "hot": 155,
+   "station": 62,
+   "stay": 47
+  },
+  "csp_calls": 853,
+  "csp_nonoptimal": 432,
+  "seed": 73,
+  "split": "evaluation",
+  "day": 9
+ },
+ {
+  "incidents": 420,
+  "handled": 415,
+  "unhandled": 5,
+  "deadline_met": 228,
+  "deadline_pct": 54.285714285714285,
+  "avg_response": 1460.4096438680288,
+  "avg_dispatch_wait": 1111.8078642962503,
+  "by_priority": {
+   "Critical": [
+    21,
+    65
+   ],
+   "High": [
+    69,
+    125
+   ],
+   "Medium": [
+    95,
+    152
+   ],
+   "Low": [
+    43,
+    78
+   ]
+  },
+  "multi_skill": [
+   74,
+   163
+  ],
+  "responders_used": 30,
+  "dispatches": 455,
+  "overtime_s": 33637.44304226608,
+  "reposition_drive_s": 46050.51497715772,
+  "decisions": {
+   "hot": 152,
+   "station": 57,
+   "stay": 43
+  },
+  "csp_calls": 842,
+  "csp_nonoptimal": 284,
+  "seed": 73,
+  "split": "evaluation",
+  "day": 10
+ },
+ {
+  "incidents": 404,
+  "handled": 394,
+  "unhandled": 10,
+  "deadline_met": 240,
+  "deadline_pct": 59.40594059405941,
+  "avg_response": 1423.3205768789621,
+  "avg_dispatch_wait": 1072.173494396364,
+  "by_priority": {
+   "Medium": [
+    102,
+    154
+   ],
+   "Critical": [
+    18,
+    62
+   ],
+   "High": [
+    72,
+    109
+   ],
+   "Low": [
+    48,
+    79
+   ]
+  },
+  "multi_skill": [
+   73,
+   165
+  ],
+  "responders_used": 30,
+  "dispatches": 438,
+  "overtime_s": 37651.703830741884,
+  "reposition_drive_s": 64526.68657077772,
+  "decisions": {
+   "hot": 183,
+   "station": 49,
+   "stay": 41
+  },
+  "csp_calls": 801,
+  "csp_nonoptimal": 293,
+  "seed": 73,
+  "split": "evaluation",
+  "day": 11
+ },
+ {
+  "incidents": 414,
+  "handled": 402,
+  "unhandled": 12,
+  "deadline_met": 226,
+  "deadline_pct": 54.589371980676326,
+  "avg_response": 1662.0478269901664,
+  "avg_dispatch_wait": 1322.3107356488704,
+  "by_priority": {
+   "High": [
+    72,
+    118
+   ],
+   "Medium": [
+    100,
+    167
+   ],
+   "Critical": [
+    17,
+    56
+   ],
+   "Low": [
+    37,
+    73
+   ]
+  },
+  "multi_skill": [
+   61,
+   161
+  ],
+  "responders_used": 30,
+  "dispatches": 440,
+  "overtime_s": 41695.93423873565,
+  "reposition_drive_s": 65623.86594102818,
+  "decisions": {
+   "hot": 159,
+   "station": 62,
+   "stay": 52
+  },
+  "csp_calls": 812,
+  "csp_nonoptimal": 404,
+  "seed": 73,
+  "split": "evaluation",
+  "day": 12
+ },
+ {
+  "incidents": 344,
+  "handled": 343,
+  "unhandled": 1,
+  "deadline_met": 249,
+  "deadline_pct": 72.38372093023256,
+  "avg_response": 942.3917715934147,
+  "avg_dispatch_wait": 636.1042371994671,
+  "by_priority": {
+   "High": [
+    65,
+    83
+   ],
+   "Medium": [
+    116,
+    142
+   ],
+   "Low": [
+    48,
+    64
+   ],
+   "Critical": [
+    20,
+    55
+   ]
+  },
+  "multi_skill": [
+   63,
+   113
+  ],
+  "responders_used": 30,
+  "dispatches": 375,
+  "overtime_s": 28246.5588002383,
+  "reposition_drive_s": 70676.33374473965,
+  "decisions": {
+   "hot": 221,
+   "station": 51,
+   "stay": 81
+  },
+  "csp_calls": 679,
+  "csp_nonoptimal": 53,
+  "seed": 73,
+  "split": "evaluation",
+  "day": 13
+ },
+ {
+  "incidents": 419,
+  "handled": 411,
+  "unhandled": 8,
+  "deadline_met": 245,
+  "deadline_pct": 58.472553699284006,
+  "avg_response": 1511.5717281315162,
+  "avg_dispatch_wait": 1171.9418999467346,
+  "by_priority": {
+   "Medium": [
+    127,
+    183
+   ],
+   "High": [
+    56,
+    107
+   ],
+   "Low": [
+    42,
+    68
+   ],
+   "Critical": [
+    20,
+    61
+   ]
+  },
+  "multi_skill": [
+   64,
+   151
+  ],
+  "responders_used": 30,
+  "dispatches": 449,
+  "overtime_s": 38882.56937184692,
+  "reposition_drive_s": 50640.56329642618,
+  "decisions": {
+   "hot": 165,
+   "station": 52,
+   "stay": 49
+  },
+  "csp_calls": 828,
+  "csp_nonoptimal": 332,
+  "seed": 73,
+  "split": "evaluation",
+  "day": 14
+ },
+ {
+  "incidents": 402,
+  "handled": 402,
+  "unhandled": 0,
+  "deadline_met": 204,
+  "deadline_pct": 50.74626865671642,
+  "avg_response": 1902.7669101128288,
+  "avg_dispatch_wait": 1542.4871858660354,
+  "by_priority": {
+   "Medium": [
+    81,
+    153
+   ],
+   "High": [
+    71,
+    124
+   ],
+   "Critical": [
+    17,
+    60
+   ],
+   "Low": [
+    35,
+    65
+   ]
+  },
+  "multi_skill": [
+   64,
+   163
+  ],
+  "responders_used": 30,
+  "dispatches": 436,
+  "overtime_s": 33247.27947139095,
+  "reposition_drive_s": 55016.53713090117,
+  "decisions": {
+   "hot": 153,
+   "station": 50,
+   "stay": 54
+  },
+  "csp_calls": 801,
+  "csp_nonoptimal": 447,
+  "seed": 73,
+  "split": "evaluation",
+  "day": 15
+ }
+]

@@ -1,0 +1,2498 @@
+[
+ {
+  "step": 0,
+  "day": 0,
+  "epsilon": 0.3,
+  "deadline_pct": 46.42857142857143,
+  "decisions": {
+   "stay": 185,
+   "hot": 28,
+   "station": 26
+  },
+  "q_states": 86,
+  "updates": 239
+ },
+ {
+  "step": 1,
+  "day": 83,
+  "epsilon": 0.2985,
+  "deadline_pct": 56.79611650485437,
+  "decisions": {
+   "stay": 157,
+   "station": 42,
+   "hot": 47
+  },
+  "q_states": 117,
+  "updates": 485
+ },
+ {
+  "step": 2,
+  "day": 60,
+  "epsilon": 0.2971,
+  "deadline_pct": 63.63636363636363,
+  "decisions": {
+   "stay": 164,
+   "station": 66,
+   "hot": 48
+  },
+  "q_states": 134,
+  "updates": 763
+ },
+ {
+  "step": 3,
+  "day": 72,
+  "epsilon": 0.2956,
+  "deadline_pct": 57.10900473933649,
+  "decisions": {
+   "stay": 142,
+   "station": 64,
+   "hot": 53
+  },
+  "q_states": 144,
+  "updates": 1022
+ },
+ {
+  "step": 4,
+  "day": 62,
+  "epsilon": 0.2941,
+  "deadline_pct": 60.256410256410255,
+  "decisions": {
+   "station": 80,
+   "hot": 81,
+   "stay": 128
+  },
+  "q_states": 159,
+  "updates": 1311
+ },
+ {
+  "step": 5,
+  "day": 90,
+  "epsilon": 0.2927,
+  "deadline_pct": 57.00483091787439,
+  "decisions": {
+   "station": 90,
+   "stay": 111,
+   "hot": 62
+  },
+  "q_states": 167,
+  "updates": 1574
+ },
+ {
+  "step": 6,
+  "day": 2,
+  "epsilon": 0.2912,
+  "deadline_pct": 57.35660847880299,
+  "decisions": {
+   "station": 77,
+   "stay": 111,
+   "hot": 59
+  },
+  "q_states": 173,
+  "updates": 1821
+ },
+ {
+  "step": 7,
+  "day": 6,
+  "epsilon": 0.2897,
+  "deadline_pct": 69.15167095115682,
+  "decisions": {
+   "hot": 73,
+   "station": 98,
+   "stay": 120
+  },
+  "q_states": 181,
+  "updates": 2112
+ },
+ {
+  "step": 8,
+  "day": 16,
+  "epsilon": 0.2883,
+  "deadline_pct": 58.717948717948715,
+  "decisions": {
+   "stay": 106,
+   "hot": 58,
+   "station": 89
+  },
+  "q_states": 181,
+  "updates": 2365
+ },
+ {
+  "step": 9,
+  "day": 19,
+  "epsilon": 0.2868,
+  "deadline_pct": 56.310679611650485,
+  "decisions": {
+   "hot": 67,
+   "stay": 116,
+   "station": 66
+  },
+  "q_states": 182,
+  "updates": 2614
+ },
+ {
+  "step": 10,
+  "day": 13,
+  "epsilon": 0.2853,
+  "deadline_pct": 60.85858585858586,
+  "decisions": {
+   "hot": 88,
+   "station": 73,
+   "stay": 111
+  },
+  "q_states": 184,
+  "updates": 2886
+ },
+ {
+  "step": 11,
+  "day": 24,
+  "epsilon": 0.2839,
+  "deadline_pct": 60.96938775510204,
+  "decisions": {
+   "station": 80,
+   "stay": 121,
+   "hot": 80
+  },
+  "q_states": 186,
+  "updates": 3167
+ },
+ {
+  "step": 12,
+  "day": 49,
+  "epsilon": 0.2824,
+  "deadline_pct": 64.48362720403023,
+  "decisions": {
+   "station": 79,
+   "stay": 101,
+   "hot": 99
+  },
+  "q_states": 190,
+  "updates": 3446
+ },
+ {
+  "step": 13,
+  "day": 12,
+  "epsilon": 0.2809,
+  "deadline_pct": 51.54394299287411,
+  "decisions": {
+   "station": 102,
+   "hot": 74,
+   "stay": 92
+  },
+  "q_states": 191,
+  "updates": 3714
+ },
+ {
+  "step": 14,
+  "day": 73,
+  "epsilon": 0.2795,
+  "deadline_pct": 55.172413793103445,
+  "decisions": {
+   "station": 101,
+   "stay": 100,
+   "hot": 83
+  },
+  "q_states": 192,
+  "updates": 3998
+ },
+ {
+  "step": 15,
+  "day": 9,
+  "epsilon": 0.278,
+  "deadline_pct": 63.037974683544306,
+  "decisions": {
+   "station": 81,
+   "hot": 97,
+   "stay": 110
+  },
+  "q_states": 193,
+  "updates": 4286
+ },
+ {
+  "step": 16,
+  "day": 75,
+  "epsilon": 0.2765,
+  "deadline_pct": 54.47570332480819,
+  "decisions": {
+   "stay": 103,
+   "station": 58,
+   "hot": 83
+  },
+  "q_states": 193,
+  "updates": 4530
+ },
+ {
+  "step": 17,
+  "day": 58,
+  "epsilon": 0.2751,
+  "deadline_pct": 52.54237288135593,
+  "decisions": {
+   "stay": 114,
+   "station": 54,
+   "hot": 88
+  },
+  "q_states": 193,
+  "updates": 4786
+ },
+ {
+  "step": 18,
+  "day": 5,
+  "epsilon": 0.2736,
+  "deadline_pct": 55.41237113402062,
+  "decisions": {
+   "stay": 104,
+   "hot": 79,
+   "station": 83
+  },
+  "q_states": 193,
+  "updates": 5052
+ },
+ {
+  "step": 19,
+  "day": 41,
+  "epsilon": 0.2721,
+  "deadline_pct": 56.416464891041166,
+  "decisions": {
+   "stay": 99,
+   "hot": 76,
+   "station": 73
+  },
+  "q_states": 195,
+  "updates": 5300
+ },
+ {
+  "step": 20,
+  "day": 95,
+  "epsilon": 0.2707,
+  "deadline_pct": 53.88471177944862,
+  "decisions": {
+   "stay": 111,
+   "station": 77,
+   "hot": 85
+  },
+  "q_states": 197,
+  "updates": 5573
+ },
+ {
+  "step": 21,
+  "day": 45,
+  "epsilon": 0.2692,
+  "deadline_pct": 58.54922279792746,
+  "decisions": {
+   "hot": 93,
+   "station": 78,
+   "stay": 96
+  },
+  "q_states": 198,
+  "updates": 5840
+ },
+ {
+  "step": 22,
+  "day": 86,
+  "epsilon": 0.2677,
+  "deadline_pct": 42.263279445727484,
+  "decisions": {
+   "station": 71,
+   "stay": 80,
+   "hot": 78
+  },
+  "q_states": 199,
+  "updates": 6069
+ },
+ {
+  "step": 23,
+  "day": 52,
+  "epsilon": 0.2663,
+  "deadline_pct": 51.50812064965197,
+  "decisions": {
+   "station": 74,
+   "hot": 83,
+   "stay": 96
+  },
+  "q_states": 199,
+  "updates": 6322
+ },
+ {
+  "step": 24,
+  "day": 53,
+  "epsilon": 0.2648,
+  "deadline_pct": 61.51898734177215,
+  "decisions": {
+   "stay": 98,
+   "hot": 85,
+   "station": 76
+  },
+  "q_states": 199,
+  "updates": 6581
+ },
+ {
+  "step": 25,
+  "day": 18,
+  "epsilon": 0.2634,
+  "deadline_pct": 57.82828282828283,
+  "decisions": {
+   "station": 77,
+   "stay": 96,
+   "hot": 95
+  },
+  "q_states": 200,
+  "updates": 6849
+ },
+ {
+  "step": 26,
+  "day": 51,
+  "epsilon": 0.2619,
+  "deadline_pct": 54.08653846153846,
+  "decisions": {
+   "stay": 95,
+   "station": 71,
+   "hot": 77
+  },
+  "q_states": 200,
+  "updates": 7092
+ },
+ {
+  "step": 27,
+  "day": 89,
+  "epsilon": 0.2604,
+  "deadline_pct": 47.417840375586856,
+  "decisions": {
+   "stay": 71,
+   "station": 68,
+   "hot": 94
+  },
+  "q_states": 200,
+  "updates": 7325
+ },
+ {
+  "step": 28,
+  "day": 14,
+  "epsilon": 0.259,
+  "deadline_pct": 65.24064171122994,
+  "decisions": {
+   "stay": 88,
+   "hot": 129,
+   "station": 78
+  },
+  "q_states": 200,
+  "updates": 7620
+ },
+ {
+  "step": 29,
+  "day": 42,
+  "epsilon": 0.2575,
+  "deadline_pct": 53.45622119815668,
+  "decisions": {
+   "hot": 101,
+   "station": 69,
+   "stay": 72
+  },
+  "q_states": 200,
+  "updates": 7862
+ },
+ {
+  "step": 30,
+  "day": 66,
+  "epsilon": 0.256,
+  "deadline_pct": 56.666666666666664,
+  "decisions": {
+   "hot": 97,
+   "station": 69,
+   "stay": 80
+  },
+  "q_states": 201,
+  "updates": 8108
+ },
+ {
+  "step": 31,
+  "day": 44,
+  "epsilon": 0.2546,
+  "deadline_pct": 58.56481481481482,
+  "decisions": {
+   "hot": 107,
+   "stay": 91,
+   "station": 50
+  },
+  "q_states": 201,
+  "updates": 8356
+ },
+ {
+  "step": 32,
+  "day": 38,
+  "epsilon": 0.2531,
+  "deadline_pct": 55.99022004889976,
+  "decisions": {
+   "hot": 94,
+   "stay": 85,
+   "station": 78
+  },
+  "q_states": 203,
+  "updates": 8613
+ },
+ {
+  "step": 33,
+  "day": 67,
+  "epsilon": 0.2516,
+  "deadline_pct": 49.559471365638764,
+  "decisions": {
+   "stay": 61,
+   "hot": 76,
+   "station": 87
+  },
+  "q_states": 203,
+  "updates": 8837
+ },
+ {
+  "step": 34,
+  "day": 36,
+  "epsilon": 0.2502,
+  "deadline_pct": 62.70718232044199,
+  "decisions": {
+   "stay": 93,
+   "station": 97,
+   "hot": 109
+  },
+  "q_states": 203,
+  "updates": 9136
+ },
+ {
+  "step": 35,
+  "day": 17,
+  "epsilon": 0.2487,
+  "deadline_pct": 65.29562982005142,
+  "decisions": {
+   "hot": 116,
+   "stay": 90,
+   "station": 85
+  },
+  "q_states": 203,
+  "updates": 9427
+ },
+ {
+  "step": 36,
+  "day": 31,
+  "epsilon": 0.2472,
+  "deadline_pct": 59.85037406483791,
+  "decisions": {
+   "hot": 111,
+   "stay": 82,
+   "station": 77
+  },
+  "q_states": 204,
+  "updates": 9697
+ },
+ {
+  "step": 37,
+  "day": 15,
+  "epsilon": 0.2458,
+  "deadline_pct": 59.39675174013921,
+  "decisions": {
+   "hot": 113,
+   "station": 75,
+   "stay": 69
+  },
+  "q_states": 205,
+  "updates": 9954
+ },
+ {
+  "step": 38,
+  "day": 68,
+  "epsilon": 0.2443,
+  "deadline_pct": 52.83018867924528,
+  "decisions": {
+   "hot": 113,
+   "station": 88,
+   "stay": 63
+  },
+  "q_states": 206,
+  "updates": 10218
+ },
+ {
+  "step": 39,
+  "day": 63,
+  "epsilon": 0.2428,
+  "deadline_pct": 54.716981132075475,
+  "decisions": {
+   "hot": 134,
+   "stay": 65,
+   "station": 68
+  },
+  "q_states": 207,
+  "updates": 10485
+ },
+ {
+  "step": 40,
+  "day": 25,
+  "epsilon": 0.2414,
+  "deadline_pct": 67.2,
+  "decisions": {
+   "hot": 132,
+   "stay": 96,
+   "station": 78
+  },
+  "q_states": 207,
+  "updates": 10791
+ },
+ {
+  "step": 41,
+  "day": 93,
+  "epsilon": 0.2399,
+  "deadline_pct": 61.51898734177215,
+  "decisions": {
+   "hot": 109,
+   "stay": 86,
+   "station": 78
+  },
+  "q_states": 207,
+  "updates": 11064
+ },
+ {
+  "step": 42,
+  "day": 80,
+  "epsilon": 0.2384,
+  "deadline_pct": 57.853403141361255,
+  "decisions": {
+   "stay": 76,
+   "hot": 130,
+   "station": 76
+  },
+  "q_states": 207,
+  "updates": 11346
+ },
+ {
+  "step": 43,
+  "day": 71,
+  "epsilon": 0.237,
+  "deadline_pct": 60.97560975609756,
+  "decisions": {
+   "hot": 142,
+   "stay": 60,
+   "station": 60
+  },
+  "q_states": 207,
+  "updates": 11608
+ },
+ {
+  "step": 44,
+  "day": 79,
+  "epsilon": 0.2355,
+  "deadline_pct": 56.06060606060606,
+  "decisions": {
+   "hot": 126,
+   "stay": 84,
+   "station": 70
+  },
+  "q_states": 207,
+  "updates": 11888
+ },
+ {
+  "step": 45,
+  "day": 37,
+  "epsilon": 0.234,
+  "deadline_pct": 56.594724220623505,
+  "decisions": {
+   "hot": 126,
+   "stay": 74,
+   "station": 56
+  },
+  "q_states": 207,
+  "updates": 12144
+ },
+ {
+  "step": 46,
+  "day": 81,
+  "epsilon": 0.2326,
+  "deadline_pct": 52.54237288135593,
+  "decisions": {
+   "stay": 66,
+   "station": 81,
+   "hot": 98
+  },
+  "q_states": 207,
+  "updates": 12389
+ },
+ {
+  "step": 47,
+  "day": 33,
+  "epsilon": 0.2311,
+  "deadline_pct": 64.8989898989899,
+  "decisions": {
+   "hot": 132,
+   "stay": 89,
+   "station": 75
+  },
+  "q_states": 207,
+  "updates": 12685
+ },
+ {
+  "step": 48,
+  "day": 78,
+  "epsilon": 0.2296,
+  "deadline_pct": 70.27707808564232,
+  "decisions": {
+   "hot": 134,
+   "station": 79,
+   "stay": 87
+  },
+  "q_states": 207,
+  "updates": 12985
+ },
+ {
+  "step": 49,
+  "day": 26,
+  "epsilon": 0.2282,
+  "deadline_pct": 52.39234449760765,
+  "decisions": {
+   "stay": 82,
+   "hot": 115,
+   "station": 61
+  },
+  "q_states": 208,
+  "updates": 13243
+ },
+ {
+  "step": 50,
+  "day": 28,
+  "epsilon": 0.2267,
+  "deadline_pct": 60.15831134564644,
+  "decisions": {
+   "hot": 128,
+   "station": 65,
+   "stay": 75
+  },
+  "q_states": 208,
+  "updates": 13511
+ },
+ {
+  "step": 51,
+  "day": 70,
+  "epsilon": 0.2252,
+  "deadline_pct": 50.669642857142854,
+  "decisions": {
+   "hot": 99,
+   "station": 62,
+   "stay": 69
+  },
+  "q_states": 208,
+  "updates": 13741
+ },
+ {
+  "step": 52,
+  "day": 35,
+  "epsilon": 0.2238,
+  "deadline_pct": 59.48717948717949,
+  "decisions": {
+   "hot": 125,
+   "stay": 84,
+   "station": 64
+  },
+  "q_states": 208,
+  "updates": 14014
+ },
+ {
+  "step": 53,
+  "day": 43,
+  "epsilon": 0.2223,
+  "deadline_pct": 60.15424164524421,
+  "decisions": {
+   "hot": 126,
+   "station": 72,
+   "stay": 70
+  },
+  "q_states": 208,
+  "updates": 14282
+ },
+ {
+  "step": 54,
+  "day": 76,
+  "epsilon": 0.2208,
+  "deadline_pct": 53.6231884057971,
+  "decisions": {
+   "station": 60,
+   "hot": 112,
+   "stay": 75
+  },
+  "q_states": 208,
+  "updates": 14529
+ },
+ {
+  "step": 55,
+  "day": 23,
+  "epsilon": 0.2194,
+  "deadline_pct": 48.62385321100918,
+  "decisions": {
+   "hot": 105,
+   "stay": 56,
+   "station": 69
+  },
+  "q_states": 208,
+  "updates": 14759
+ },
+ {
+  "step": 56,
+  "day": 57,
+  "epsilon": 0.2179,
+  "deadline_pct": 59.35828877005348,
+  "decisions": {
+   "hot": 126,
+   "stay": 82,
+   "station": 72
+  },
+  "q_states": 208,
+  "updates": 15039
+ },
+ {
+  "step": 57,
+  "day": 88,
+  "epsilon": 0.2164,
+  "deadline_pct": 52.764976958525345,
+  "decisions": {
+   "hot": 98,
+   "stay": 67,
+   "station": 66
+  },
+  "q_states": 208,
+  "updates": 15270
+ },
+ {
+  "step": 58,
+  "day": 8,
+  "epsilon": 0.215,
+  "deadline_pct": 46.01366742596811,
+  "decisions": {
+   "hot": 107,
+   "stay": 66,
+   "station": 68
+  },
+  "q_states": 209,
+  "updates": 15511
+ },
+ {
+  "step": 59,
+  "day": 61,
+  "epsilon": 0.2135,
+  "deadline_pct": 53.04136253041362,
+  "decisions": {
+   "hot": 120,
+   "station": 72,
+   "stay": 54
+  },
+  "q_states": 209,
+  "updates": 15757
+ },
+ {
+  "step": 60,
+  "day": 82,
+  "epsilon": 0.212,
+  "deadline_pct": 61.917098445595855,
+  "decisions": {
+   "hot": 138,
+   "station": 83,
+   "stay": 69
+  },
+  "q_states": 209,
+  "updates": 16047
+ },
+ {
+  "step": 61,
+  "day": 94,
+  "epsilon": 0.2106,
+  "deadline_pct": 63.58974358974359,
+  "decisions": {
+   "hot": 147,
+   "stay": 86,
+   "station": 61
+  },
+  "q_states": 210,
+  "updates": 16341
+ },
+ {
+  "step": 62,
+  "day": 1,
+  "epsilon": 0.2091,
+  "deadline_pct": 57.74278215223097,
+  "decisions": {
+   "hot": 135,
+   "station": 64,
+   "stay": 78
+  },
+  "q_states": 210,
+  "updates": 16618
+ },
+ {
+  "step": 63,
+  "day": 29,
+  "epsilon": 0.2076,
+  "deadline_pct": 58.0722891566265,
+  "decisions": {
+   "hot": 152,
+   "stay": 53,
+   "station": 71
+  },
+  "q_states": 210,
+  "updates": 16894
+ },
+ {
+  "step": 64,
+  "day": 30,
+  "epsilon": 0.2062,
+  "deadline_pct": 56.33802816901409,
+  "decisions": {
+   "hot": 130,
+   "station": 61,
+   "stay": 62
+  },
+  "q_states": 210,
+  "updates": 17147
+ },
+ {
+  "step": 65,
+  "day": 22,
+  "epsilon": 0.2047,
+  "deadline_pct": 63.42710997442455,
+  "decisions": {
+   "hot": 123,
+   "station": 70,
+   "stay": 89
+  },
+  "q_states": 210,
+  "updates": 17429
+ },
+ {
+  "step": 66,
+  "day": 91,
+  "epsilon": 0.2032,
+  "deadline_pct": 65.6470588235294,
+  "decisions": {
+   "hot": 129,
+   "station": 68,
+   "stay": 73
+  },
+  "q_states": 211,
+  "updates": 17699
+ },
+ {
+  "step": 67,
+  "day": 54,
+  "epsilon": 0.2018,
+  "deadline_pct": 56.09137055837564,
+  "decisions": {
+   "hot": 154,
+   "station": 39,
+   "stay": 71
+  },
+  "q_states": 211,
+  "updates": 17963
+ },
+ {
+  "step": 68,
+  "day": 48,
+  "epsilon": 0.2003,
+  "deadline_pct": 60.68601583113456,
+  "decisions": {
+   "hot": 134,
+   "station": 70,
+   "stay": 64
+  },
+  "q_states": 211,
+  "updates": 18231
+ },
+ {
+  "step": 69,
+  "day": 40,
+  "epsilon": 0.1988,
+  "deadline_pct": 55.932203389830505,
+  "decisions": {
+   "hot": 137,
+   "station": 67,
+   "stay": 51
+  },
+  "q_states": 211,
+  "updates": 18486
+ },
+ {
+  "step": 70,
+  "day": 59,
+  "epsilon": 0.1974,
+  "deadline_pct": 55.3921568627451,
+  "decisions": {
+   "hot": 132,
+   "stay": 58,
+   "station": 47
+  },
+  "q_states": 211,
+  "updates": 18723
+ },
+ {
+  "step": 71,
+  "day": 92,
+  "epsilon": 0.1959,
+  "deadline_pct": 54.76190476190476,
+  "decisions": {
+   "hot": 133,
+   "stay": 57,
+   "station": 55
+  },
+  "q_states": 211,
+  "updates": 18968
+ },
+ {
+  "step": 72,
+  "day": 3,
+  "epsilon": 0.1945,
+  "deadline_pct": 49.88662131519274,
+  "decisions": {
+   "hot": 113,
+   "stay": 70,
+   "station": 58
+  },
+  "q_states": 212,
+  "updates": 19209
+ },
+ {
+  "step": 73,
+  "day": 84,
+  "epsilon": 0.193,
+  "deadline_pct": 58.92018779342723,
+  "decisions": {
+   "hot": 130,
+   "stay": 100,
+   "station": 50
+  },
+  "q_states": 212,
+  "updates": 19489
+ },
+ {
+  "step": 74,
+  "day": 34,
+  "epsilon": 0.1915,
+  "deadline_pct": 55.83756345177665,
+  "decisions": {
+   "hot": 126,
+   "stay": 89,
+   "station": 57
+  },
+  "q_states": 212,
+  "updates": 19761
+ },
+ {
+  "step": 75,
+  "day": 64,
+  "epsilon": 0.1901,
+  "deadline_pct": 55.0,
+  "decisions": {
+   "hot": 126,
+   "station": 67,
+   "stay": 78
+  },
+  "q_states": 212,
+  "updates": 20032
+ },
+ {
+  "step": 76,
+  "day": 56,
+  "epsilon": 0.1886,
+  "deadline_pct": 50.0,
+  "decisions": {
+   "hot": 109,
+   "station": 47,
+   "stay": 78
+  },
+  "q_states": 212,
+  "updates": 20266
+ },
+ {
+  "step": 77,
+  "day": 69,
+  "epsilon": 0.1871,
+  "deadline_pct": 57.853403141361255,
+  "decisions": {
+   "hot": 143,
+   "stay": 70,
+   "station": 64
+  },
+  "q_states": 212,
+  "updates": 20543
+ },
+ {
+  "step": 78,
+  "day": 47,
+  "epsilon": 0.1857,
+  "deadline_pct": 54.196642685851316,
+  "decisions": {
+   "hot": 129,
+   "station": 73,
+   "stay": 51
+  },
+  "q_states": 212,
+  "updates": 20796
+ },
+ {
+  "step": 79,
+  "day": 65,
+  "epsilon": 0.1842,
+  "deadline_pct": 59.90675990675991,
+  "decisions": {
+   "stay": 98,
+   "hot": 103,
+   "station": 61
+  },
+  "q_states": 212,
+  "updates": 21058
+ },
+ {
+  "step": 80,
+  "day": 50,
+  "epsilon": 0.1827,
+  "deadline_pct": 55.39568345323741,
+  "decisions": {
+   "hot": 90,
+   "station": 73,
+   "stay": 85
+  },
+  "q_states": 212,
+  "updates": 21306
+ },
+ {
+  "step": 81,
+  "day": 55,
+  "epsilon": 0.1813,
+  "deadline_pct": 71.5846994535519,
+  "decisions": {
+   "hot": 140,
+   "station": 82,
+   "stay": 95
+  },
+  "q_states": 212,
+  "updates": 21623
+ },
+ {
+  "step": 82,
+  "day": 20,
+  "epsilon": 0.1798,
+  "deadline_pct": 46.65127020785219,
+  "decisions": {
+   "hot": 87,
+   "station": 55,
+   "stay": 72
+  },
+  "q_states": 213,
+  "updates": 21837
+ },
+ {
+  "step": 83,
+  "day": 74,
+  "epsilon": 0.1783,
+  "deadline_pct": 64.87179487179488,
+  "decisions": {
+   "hot": 123,
+   "station": 63,
+   "stay": 98
+  },
+  "q_states": 213,
+  "updates": 22121
+ },
+ {
+  "step": 84,
+  "day": 4,
+  "epsilon": 0.1769,
+  "deadline_pct": 57.783018867924525,
+  "decisions": {
+   "stay": 93,
+   "hot": 106,
+   "station": 63
+  },
+  "q_states": 213,
+  "updates": 22383
+ },
+ {
+  "step": 85,
+  "day": 87,
+  "epsilon": 0.1754,
+  "deadline_pct": 55.35248041775457,
+  "decisions": {
+   "hot": 134,
+   "station": 67,
+   "stay": 95
+  },
+  "q_states": 213,
+  "updates": 22679
+ },
+ {
+  "step": 86,
+  "day": 27,
+  "epsilon": 0.1739,
+  "deadline_pct": 51.21412803532009,
+  "decisions": {
+   "station": 63,
+   "hot": 94,
+   "stay": 73
+  },
+  "q_states": 213,
+  "updates": 22909
+ },
+ {
+  "step": 87,
+  "day": 77,
+  "epsilon": 0.1725,
+  "deadline_pct": 60.95238095238095,
+  "decisions": {
+   "hot": 112,
+   "stay": 100,
+   "station": 62
+  },
+  "q_states": 213,
+  "updates": 23183
+ },
+ {
+  "step": 88,
+  "day": 32,
+  "epsilon": 0.171,
+  "deadline_pct": 52.53012048192771,
+  "decisions": {
+   "hot": 103,
+   "station": 69,
+   "stay": 64
+  },
+  "q_states": 213,
+  "updates": 23419
+ },
+ {
+  "step": 89,
+  "day": 39,
+  "epsilon": 0.1695,
+  "deadline_pct": 58.3743842364532,
+  "decisions": {
+   "hot": 113,
+   "stay": 68,
+   "station": 66
+  },
+  "q_states": 213,
+  "updates": 23666
+ },
+ {
+  "step": 90,
+  "day": 85,
+  "epsilon": 0.1681,
+  "deadline_pct": 60.9254498714653,
+  "decisions": {
+   "hot": 116,
+   "stay": 79,
+   "station": 91
+  },
+  "q_states": 214,
+  "updates": 23952
+ },
+ {
+  "step": 91,
+  "day": 21,
+  "epsilon": 0.1666,
+  "deadline_pct": 52.73159144893112,
+  "decisions": {
+   "stay": 71,
+   "hot": 139,
+   "station": 46
+  },
+  "q_states": 214,
+  "updates": 24208
+ },
+ {
+  "step": 92,
+  "day": 46,
+  "epsilon": 0.1651,
+  "deadline_pct": 55.16372795969773,
+  "decisions": {
+   "hot": 136,
+   "stay": 79,
+   "station": 47
+  },
+  "q_states": 214,
+  "updates": 24470
+ },
+ {
+  "step": 93,
+  "day": 10,
+  "epsilon": 0.1637,
+  "deadline_pct": 55.602536997885835,
+  "decisions": {
+   "stay": 93,
+   "station": 42,
+   "hot": 87
+  },
+  "q_states": 214,
+  "updates": 24692
+ },
+ {
+  "step": 94,
+  "day": 11,
+  "epsilon": 0.1622,
+  "deadline_pct": 55.38461538461539,
+  "decisions": {
+   "stay": 86,
+   "hot": 135,
+   "station": 54
+  },
+  "q_states": 214,
+  "updates": 24967
+ },
+ {
+  "step": 95,
+  "day": 7,
+  "epsilon": 0.1607,
+  "deadline_pct": 53.66492146596859,
+  "decisions": {
+   "hot": 115,
+   "stay": 80,
+   "station": 63
+  },
+  "q_states": 214,
+  "updates": 25225
+ },
+ {
+  "step": 96,
+  "day": 51,
+  "epsilon": 0.1593,
+  "deadline_pct": 56.73076923076923,
+  "decisions": {
+   "hot": 125,
+   "stay": 61,
+   "station": 60
+  },
+  "q_states": 214,
+  "updates": 25471
+ },
+ {
+  "step": 97,
+  "day": 94,
+  "epsilon": 0.1578,
+  "deadline_pct": 65.8974358974359,
+  "decisions": {
+   "hot": 138,
+   "stay": 100,
+   "station": 63
+  },
+  "q_states": 214,
+  "updates": 25772
+ },
+ {
+  "step": 98,
+  "day": 55,
+  "epsilon": 0.1563,
+  "deadline_pct": 69.67213114754098,
+  "decisions": {
+   "hot": 147,
+   "stay": 105,
+   "station": 67
+  },
+  "q_states": 214,
+  "updates": 26091
+ },
+ {
+  "step": 99,
+  "day": 35,
+  "epsilon": 0.1549,
+  "deadline_pct": 59.743589743589745,
+  "decisions": {
+   "hot": 137,
+   "stay": 74,
+   "station": 55
+  },
+  "q_states": 214,
+  "updates": 26357
+ },
+ {
+  "step": 100,
+  "day": 81,
+  "epsilon": 0.1534,
+  "deadline_pct": 51.08958837772397,
+  "decisions": {
+   "stay": 70,
+   "hot": 123,
+   "station": 55
+  },
+  "q_states": 214,
+  "updates": 26605
+ },
+ {
+  "step": 101,
+  "day": 38,
+  "epsilon": 0.1519,
+  "deadline_pct": 54.52322738386308,
+  "decisions": {
+   "hot": 142,
+   "stay": 71,
+   "station": 51
+  },
+  "q_states": 214,
+  "updates": 26869
+ },
+ {
+  "step": 102,
+  "day": 20,
+  "epsilon": 0.1505,
+  "deadline_pct": 47.57505773672055,
+  "decisions": {
+   "hot": 124,
+   "stay": 50,
+   "station": 45
+  },
+  "q_states": 214,
+  "updates": 27088
+ },
+ {
+  "step": 103,
+  "day": 85,
+  "epsilon": 0.149,
+  "deadline_pct": 59.383033419023135,
+  "decisions": {
+   "stay": 103,
+   "station": 57,
+   "hot": 128
+  },
+  "q_states": 214,
+  "updates": 27376
+ },
+ {
+  "step": 104,
+  "day": 50,
+  "epsilon": 0.1475,
+  "deadline_pct": 55.15587529976019,
+  "decisions": {
+   "stay": 70,
+   "hot": 117,
+   "station": 65
+  },
+  "q_states": 214,
+  "updates": 27628
+ },
+ {
+  "step": 105,
+  "day": 36,
+  "epsilon": 0.1461,
+  "deadline_pct": 63.812154696132595,
+  "decisions": {
+   "stay": 77,
+   "hot": 140,
+   "station": 75
+  },
+  "q_states": 214,
+  "updates": 27920
+ },
+ {
+  "step": 106,
+  "day": 30,
+  "epsilon": 0.1446,
+  "deadline_pct": 55.86854460093897,
+  "decisions": {
+   "hot": 137,
+   "stay": 56,
+   "station": 71
+  },
+  "q_states": 214,
+  "updates": 28184
+ },
+ {
+  "step": 107,
+  "day": 76,
+  "epsilon": 0.1431,
+  "deadline_pct": 57.971014492753625,
+  "decisions": {
+   "hot": 116,
+   "stay": 96,
+   "station": 47
+  },
+  "q_states": 214,
+  "updates": 28443
+ },
+ {
+  "step": 108,
+  "day": 5,
+  "epsilon": 0.1417,
+  "deadline_pct": 53.09278350515464,
+  "decisions": {
+   "hot": 130,
+   "stay": 92,
+   "station": 43
+  },
+  "q_states": 214,
+  "updates": 28708
+ },
+ {
+  "step": 109,
+  "day": 56,
+  "epsilon": 0.1402,
+  "deadline_pct": 47.2093023255814,
+  "decisions": {
+   "hot": 110,
+   "stay": 90,
+   "station": 36
+  },
+  "q_states": 214,
+  "updates": 28944
+ },
+ {
+  "step": 110,
+  "day": 60,
+  "epsilon": 0.1387,
+  "deadline_pct": 64.41558441558442,
+  "decisions": {
+   "hot": 127,
+   "station": 51,
+   "stay": 102
+  },
+  "q_states": 214,
+  "updates": 29224
+ },
+ {
+  "step": 111,
+  "day": 82,
+  "epsilon": 0.1373,
+  "deadline_pct": 63.21243523316062,
+  "decisions": {
+   "hot": 128,
+   "stay": 107,
+   "station": 60
+  },
+  "q_states": 215,
+  "updates": 29519
+ },
+ {
+  "step": 112,
+  "day": 25,
+  "epsilon": 0.1358,
+  "deadline_pct": 65.86666666666666,
+  "decisions": {
+   "hot": 134,
+   "stay": 118,
+   "station": 49
+  },
+  "q_states": 215,
+  "updates": 29820
+ },
+ {
+  "step": 113,
+  "day": 65,
+  "epsilon": 0.1343,
+  "deadline_pct": 54.312354312354316,
+  "decisions": {
+   "hot": 115,
+   "stay": 98,
+   "station": 44
+  },
+  "q_states": 215,
+  "updates": 30077
+ },
+ {
+  "step": 114,
+  "day": 42,
+  "epsilon": 0.1329,
+  "deadline_pct": 56.68202764976959,
+  "decisions": {
+   "hot": 111,
+   "stay": 99,
+   "station": 38
+  },
+  "q_states": 215,
+  "updates": 30325
+ },
+ {
+  "step": 115,
+  "day": 63,
+  "epsilon": 0.1314,
+  "deadline_pct": 50.70754716981132,
+  "decisions": {
+   "hot": 111,
+   "stay": 107,
+   "station": 42
+  },
+  "q_states": 215,
+  "updates": 30585
+ },
+ {
+  "step": 116,
+  "day": 74,
+  "epsilon": 0.1299,
+  "deadline_pct": 65.12820512820512,
+  "decisions": {
+   "hot": 139,
+   "station": 44,
+   "stay": 104
+  },
+  "q_states": 215,
+  "updates": 30872
+ },
+ {
+  "step": 117,
+  "day": 53,
+  "epsilon": 0.1285,
+  "deadline_pct": 59.74683544303797,
+  "decisions": {
+   "hot": 120,
+   "stay": 104,
+   "station": 49
+  },
+  "q_states": 215,
+  "updates": 31145
+ },
+ {
+  "step": 118,
+  "day": 32,
+  "epsilon": 0.127,
+  "deadline_pct": 57.10843373493976,
+  "decisions": {
+   "hot": 99,
+   "stay": 90,
+   "station": 55
+  },
+  "q_states": 215,
+  "updates": 31389
+ },
+ {
+  "step": 119,
+  "day": 40,
+  "epsilon": 0.1255,
+  "deadline_pct": 55.69007263922518,
+  "decisions": {
+   "hot": 122,
+   "stay": 91,
+   "station": 42
+  },
+  "q_states": 215,
+  "updates": 31644
+ },
+ {
+  "step": 120,
+  "day": 45,
+  "epsilon": 0.1241,
+  "deadline_pct": 59.067357512953365,
+  "decisions": {
+   "hot": 131,
+   "stay": 99,
+   "station": 46
+  },
+  "q_states": 215,
+  "updates": 31920
+ },
+ {
+  "step": 121,
+  "day": 95,
+  "epsilon": 0.1226,
+  "deadline_pct": 57.142857142857146,
+  "decisions": {
+   "hot": 126,
+   "stay": 107,
+   "station": 42
+  },
+  "q_states": 215,
+  "updates": 32195
+ },
+ {
+  "step": 122,
+  "day": 41,
+  "epsilon": 0.1212,
+  "deadline_pct": 57.6271186440678,
+  "decisions": {
+   "hot": 135,
+   "stay": 82,
+   "station": 40
+  },
+  "q_states": 215,
+  "updates": 32452
+ },
+ {
+  "step": 123,
+  "day": 78,
+  "epsilon": 0.1197,
+  "deadline_pct": 68.26196473551637,
+  "decisions": {
+   "hot": 159,
+   "stay": 88,
+   "station": 45
+  },
+  "q_states": 215,
+  "updates": 32744
+ },
+ {
+  "step": 124,
+  "day": 27,
+  "epsilon": 0.1182,
+  "deadline_pct": 47.019867549668874,
+  "decisions": {
+   "hot": 116,
+   "stay": 54,
+   "station": 48
+  },
+  "q_states": 215,
+  "updates": 32962
+ },
+ {
+  "step": 125,
+  "day": 12,
+  "epsilon": 0.1168,
+  "deadline_pct": 51.54394299287411,
+  "decisions": {
+   "hot": 141,
+   "stay": 87,
+   "station": 43
+  },
+  "q_states": 215,
+  "updates": 33233
+ },
+ {
+  "step": 126,
+  "day": 48,
+  "epsilon": 0.1153,
+  "deadline_pct": 59.63060686015831,
+  "decisions": {
+   "hot": 134,
+   "stay": 66,
+   "station": 56
+  },
+  "q_states": 215,
+  "updates": 33489
+ },
+ {
+  "step": 127,
+  "day": 57,
+  "epsilon": 0.1138,
+  "deadline_pct": 59.35828877005348,
+  "decisions": {
+   "stay": 79,
+   "hot": 134,
+   "station": 77
+  },
+  "q_states": 215,
+  "updates": 33779
+ },
+ {
+  "step": 128,
+  "day": 92,
+  "epsilon": 0.1124,
+  "deadline_pct": 47.61904761904762,
+  "decisions": {
+   "hot": 129,
+   "stay": 64,
+   "station": 44
+  },
+  "q_states": 215,
+  "updates": 34016
+ },
+ {
+  "step": 129,
+  "day": 28,
+  "epsilon": 0.1109,
+  "deadline_pct": 61.21372031662269,
+  "decisions": {
+   "hot": 156,
+   "stay": 77,
+   "station": 42
+  },
+  "q_states": 216,
+  "updates": 34291
+ },
+ {
+  "step": 130,
+  "day": 19,
+  "epsilon": 0.1094,
+  "deadline_pct": 50.970873786407765,
+  "decisions": {
+   "hot": 131,
+   "stay": 51,
+   "station": 38
+  },
+  "q_states": 216,
+  "updates": 34511
+ },
+ {
+  "step": 131,
+  "day": 59,
+  "epsilon": 0.108,
+  "deadline_pct": 58.333333333333336,
+  "decisions": {
+   "hot": 157,
+   "stay": 59,
+   "station": 48
+  },
+  "q_states": 216,
+  "updates": 34775
+ },
+ {
+  "step": 132,
+  "day": 68,
+  "epsilon": 0.1065,
+  "deadline_pct": 52.83018867924528,
+  "decisions": {
+   "hot": 137,
+   "station": 42,
+   "stay": 71
+  },
+  "q_states": 216,
+  "updates": 35025
+ },
+ {
+  "step": 133,
+  "day": 21,
+  "epsilon": 0.105,
+  "deadline_pct": 53.681710213776725,
+  "decisions": {
+   "hot": 146,
+   "stay": 69,
+   "station": 43
+  },
+  "q_states": 216,
+  "updates": 35283
+ },
+ {
+  "step": 134,
+  "day": 18,
+  "epsilon": 0.1036,
+  "deadline_pct": 59.09090909090909,
+  "decisions": {
+   "hot": 157,
+   "stay": 68,
+   "station": 41
+  },
+  "q_states": 216,
+  "updates": 35549
+ },
+ {
+  "step": 135,
+  "day": 72,
+  "epsilon": 0.1021,
+  "deadline_pct": 59.47867298578199,
+  "decisions": {
+   "hot": 135,
+   "stay": 84,
+   "station": 47
+  },
+  "q_states": 216,
+  "updates": 35815
+ },
+ {
+  "step": 136,
+  "day": 39,
+  "epsilon": 0.1006,
+  "deadline_pct": 58.86699507389162,
+  "decisions": {
+   "hot": 143,
+   "stay": 68,
+   "station": 49
+  },
+  "q_states": 216,
+  "updates": 36075
+ },
+ {
+  "step": 137,
+  "day": 69,
+  "epsilon": 0.0992,
+  "deadline_pct": 60.20942408376963,
+  "decisions": {
+   "hot": 139,
+   "stay": 81,
+   "station": 57
+  },
+  "q_states": 216,
+  "updates": 36352
+ },
+ {
+  "step": 138,
+  "day": 49,
+  "epsilon": 0.0977,
+  "deadline_pct": 66.24685138539043,
+  "decisions": {
+   "hot": 140,
+   "stay": 85,
+   "station": 76
+  },
+  "q_states": 216,
+  "updates": 36653
+ },
+ {
+  "step": 139,
+  "day": 61,
+  "epsilon": 0.0962,
+  "deadline_pct": 54.74452554744526,
+  "decisions": {
+   "hot": 126,
+   "stay": 77,
+   "station": 52
+  },
+  "q_states": 216,
+  "updates": 36908
+ },
+ {
+  "step": 140,
+  "day": 93,
+  "epsilon": 0.0948,
+  "deadline_pct": 60.0,
+  "decisions": {
+   "hot": 142,
+   "stay": 78,
+   "station": 69
+  },
+  "q_states": 216,
+  "updates": 37197
+ },
+ {
+  "step": 141,
+  "day": 15,
+  "epsilon": 0.0933,
+  "deadline_pct": 54.524361948955914,
+  "decisions": {
+   "hot": 143,
+   "stay": 61,
+   "station": 50
+  },
+  "q_states": 216,
+  "updates": 37451
+ },
+ {
+  "step": 142,
+  "day": 62,
+  "epsilon": 0.0918,
+  "deadline_pct": 60.76923076923077,
+  "decisions": {
+   "hot": 154,
+   "stay": 83,
+   "station": 46
+  },
+  "q_states": 216,
+  "updates": 37734
+ },
+ {
+  "step": 143,
+  "day": 37,
+  "epsilon": 0.0904,
+  "deadline_pct": 57.79376498800959,
+  "decisions": {
+   "hot": 124,
+   "stay": 70,
+   "station": 47
+  },
+  "q_states": 216,
+  "updates": 37975
+ },
+ {
+  "step": 144,
+  "day": 90,
+  "epsilon": 0.0889,
+  "deadline_pct": 61.594202898550726,
+  "decisions": {
+   "hot": 123,
+   "stay": 83,
+   "station": 54
+  },
+  "q_states": 216,
+  "updates": 38235
+ },
+ {
+  "step": 145,
+  "day": 0,
+  "epsilon": 0.0874,
+  "deadline_pct": 43.80952380952381,
+  "decisions": {
+   "hot": 97,
+   "stay": 72,
+   "station": 69
+  },
+  "q_states": 216,
+  "updates": 38473
+ },
+ {
+  "step": 146,
+  "day": 44,
+  "epsilon": 0.086,
+  "deadline_pct": 57.175925925925924,
+  "decisions": {
+   "hot": 136,
+   "stay": 64,
+   "station": 53
+  },
+  "q_states": 216,
+  "updates": 38726
+ },
+ {
+  "step": 147,
+  "day": 33,
+  "epsilon": 0.0845,
+  "deadline_pct": 63.13131313131313,
+  "decisions": {
+   "hot": 148,
+   "stay": 76,
+   "station": 59
+  },
+  "q_states": 216,
+  "updates": 39009
+ },
+ {
+  "step": 148,
+  "day": 11,
+  "epsilon": 0.083,
+  "deadline_pct": 56.92307692307692,
+  "decisions": {
+   "hot": 137,
+   "stay": 86,
+   "station": 45
+  },
+  "q_states": 216,
+  "updates": 39277
+ },
+ {
+  "step": 149,
+  "day": 47,
+  "epsilon": 0.0816,
+  "deadline_pct": 52.51798561151079,
+  "decisions": {
+   "hot": 131,
+   "stay": 81,
+   "station": 44
+  },
+  "q_states": 216,
+  "updates": 39533
+ },
+ {
+  "step": 150,
+  "day": 80,
+  "epsilon": 0.0801,
+  "deadline_pct": 56.282722513089006,
+  "decisions": {
+   "hot": 141,
+   "stay": 77,
+   "station": 60
+  },
+  "q_states": 216,
+  "updates": 39811
+ },
+ {
+  "step": 151,
+  "day": 52,
+  "epsilon": 0.0786,
+  "deadline_pct": 51.04408352668214,
+  "decisions": {
+   "hot": 156,
+   "stay": 75,
+   "station": 31
+  },
+  "q_states": 216,
+  "updates": 40073
+ },
+ {
+  "step": 152,
+  "day": 64,
+  "epsilon": 0.0772,
+  "deadline_pct": 57.5,
+  "decisions": {
+   "hot": 152,
+   "station": 26,
+   "stay": 97
+  },
+  "q_states": 216,
+  "updates": 40348
+ },
+ {
+  "step": 153,
+  "day": 16,
+  "epsilon": 0.0757,
+  "deadline_pct": 58.717948717948715,
+  "decisions": {
+   "hot": 147,
+   "stay": 94,
+   "station": 27
+  },
+  "q_states": 216,
+  "updates": 40616
+ },
+ {
+  "step": 154,
+  "day": 23,
+  "epsilon": 0.0742,
+  "deadline_pct": 51.8348623853211,
+  "decisions": {
+   "hot": 125,
+   "stay": 88,
+   "station": 30
+  },
+  "q_states": 216,
+  "updates": 40859
+ },
+ {
+  "step": 155,
+  "day": 91,
+  "epsilon": 0.0728,
+  "deadline_pct": 60.0,
+  "decisions": {
+   "hot": 119,
+   "stay": 84,
+   "station": 40
+  },
+  "q_states": 216,
+  "updates": 41102
+ },
+ {
+  "step": 156,
+  "day": 58,
+  "epsilon": 0.0713,
+  "deadline_pct": 55.44794188861985,
+  "decisions": {
+   "hot": 143,
+   "stay": 87,
+   "station": 28
+  },
+  "q_states": 216,
+  "updates": 41360
+ },
+ {
+  "step": 157,
+  "day": 70,
+  "epsilon": 0.0698,
+  "deadline_pct": 44.19642857142857,
+  "decisions": {
+   "hot": 104,
+   "stay": 63,
+   "station": 37
+  },
+  "q_states": 216,
+  "updates": 41564
+ },
+ {
+  "step": 158,
+  "day": 2,
+  "epsilon": 0.0684,
+  "deadline_pct": 57.85536159600998,
+  "decisions": {
+   "hot": 119,
+   "stay": 97,
+   "station": 43
+  },
+  "q_states": 216,
+  "updates": 41823
+ },
+ {
+  "step": 159,
+  "day": 67,
+  "epsilon": 0.0669,
+  "deadline_pct": 50.66079295154185,
+  "decisions": {
+   "hot": 129,
+   "stay": 68,
+   "station": 34
+  },
+  "q_states": 217,
+  "updates": 42054
+ },
+ {
+  "step": 160,
+  "day": 8,
+  "epsilon": 0.0654,
+  "deadline_pct": 52.391799544419136,
+  "decisions": {
+   "stay": 83,
+   "hot": 130,
+   "station": 52
+  },
+  "q_states": 217,
+  "updates": 42319
+ },
+ {
+  "step": 161,
+  "day": 14,
+  "epsilon": 0.064,
+  "deadline_pct": 64.70588235294117,
+  "decisions": {
+   "hot": 142,
+   "stay": 95,
+   "station": 46
+  },
+  "q_states": 217,
+  "updates": 42602
+ },
+ {
+  "step": 162,
+  "day": 10,
+  "epsilon": 0.0625,
+  "deadline_pct": 50.7399577167019,
+  "decisions": {
+   "hot": 109,
+   "stay": 72,
+   "station": 33
+  },
+  "q_states": 217,
+  "updates": 42816
+ },
+ {
+  "step": 163,
+  "day": 3,
+  "epsilon": 0.061,
+  "deadline_pct": 49.43310657596372,
+  "decisions": {
+   "hot": 130,
+   "stay": 78,
+   "station": 30
+  },
+  "q_states": 218,
+  "updates": 43054
+ },
+ {
+  "step": 164,
+  "day": 77,
+  "epsilon": 0.0596,
+  "deadline_pct": 62.38095238095238,
+  "decisions": {
+   "hot": 133,
+   "stay": 85,
+   "station": 42
+  },
+  "q_states": 218,
+  "updates": 43314
+ },
+ {
+  "step": 165,
+  "day": 22,
+  "epsilon": 0.0581,
+  "deadline_pct": 61.892583120204606,
+  "decisions": {
+   "hot": 158,
+   "stay": 91,
+   "station": 32
+  },
+  "q_states": 218,
+  "updates": 43595
+ },
+ {
+  "step": 166,
+  "day": 71,
+  "epsilon": 0.0566,
+  "deadline_pct": 59.26829268292683,
+  "decisions": {
+   "hot": 134,
+   "stay": 89,
+   "station": 39
+  },
+  "q_states": 218,
+  "updates": 43857
+ },
+ {
+  "step": 167,
+  "day": 46,
+  "epsilon": 0.0552,
+  "deadline_pct": 56.67506297229219,
+  "decisions": {
+   "hot": 139,
+   "station": 35,
+   "stay": 79
+  },
+  "q_states": 218,
+  "updates": 44110
+ },
+ {
+  "step": 168,
+  "day": 86,
+  "epsilon": 0.0537,
+  "deadline_pct": 43.87990762124711,
+  "decisions": {
+   "hot": 140,
+   "stay": 58,
+   "station": 21
+  },
+  "q_states": 218,
+  "updates": 44329
+ },
+ {
+  "step": 169,
+  "day": 4,
+  "epsilon": 0.0523,
+  "deadline_pct": 59.43396226415094,
+  "decisions": {
+   "hot": 144,
+   "stay": 81,
+   "station": 41
+  },
+  "q_states": 218,
+  "updates": 44595
+ },
+ {
+  "step": 170,
+  "day": 54,
+  "epsilon": 0.0508,
+  "deadline_pct": 60.40609137055838,
+  "decisions": {
+   "hot": 139,
+   "stay": 82,
+   "station": 50
+  },
+  "q_states": 218,
+  "updates": 44866
+ },
+ {
+  "step": 171,
+  "day": 88,
+  "epsilon": 0.0493,
+  "deadline_pct": 50.46082949308756,
+  "decisions": {
+   "hot": 129,
+   "stay": 81,
+   "station": 27
+  },
+  "q_states": 218,
+  "updates": 45103
+ },
+ {
+  "step": 172,
+  "day": 26,
+  "epsilon": 0.0479,
+  "deadline_pct": 49.52153110047847,
+  "decisions": {
+   "hot": 130,
+   "stay": 78,
+   "station": 37
+  },
+  "q_states": 218,
+  "updates": 45348
+ },
+ {
+  "step": 173,
+  "day": 31,
+  "epsilon": 0.0464,
+  "deadline_pct": 60.84788029925187,
+  "decisions": {
+   "hot": 169,
+   "stay": 62,
+   "station": 48
+  },
+  "q_states": 218,
+  "updates": 45627
+ },
+ {
+  "step": 174,
+  "day": 84,
+  "epsilon": 0.0449,
+  "deadline_pct": 59.15492957746479,
+  "decisions": {
+   "hot": 155,
+   "stay": 69,
+   "station": 41
+  },
+  "q_states": 218,
+  "updates": 45892
+ },
+ {
+  "step": 175,
+  "day": 17,
+  "epsilon": 0.0435,
+  "deadline_pct": 62.210796915167094,
+  "decisions": {
+   "hot": 183,
+   "stay": 68,
+   "station": 37
+  },
+  "q_states": 218,
+  "updates": 46180
+ },
+ {
+  "step": 176,
+  "day": 66,
+  "epsilon": 0.042,
+  "deadline_pct": 54.04761904761905,
+  "decisions": {
+   "hot": 126,
+   "stay": 65,
+   "station": 39
+  },
+  "q_states": 218,
+  "updates": 46410
+ },
+ {
+  "step": 177,
+  "day": 89,
+  "epsilon": 0.0405,
+  "deadline_pct": 49.06103286384977,
+  "decisions": {
+   "hot": 154,
+   "station": 36,
+   "stay": 49
+  },
+  "q_states": 218,
+  "updates": 46649
+ },
+ {
+  "step": 178,
+  "day": 29,
+  "epsilon": 0.0391,
+  "deadline_pct": 59.036144578313255,
+  "decisions": {
+   "hot": 154,
+   "stay": 64,
+   "station": 47
+  },
+  "q_states": 218,
+  "updates": 46914
+ },
+ {
+  "step": 179,
+  "day": 75,
+  "epsilon": 0.0376,
+  "deadline_pct": 53.70843989769821,
+  "decisions": {
+   "hot": 144,
+   "stay": 59,
+   "station": 47
+  },
+  "q_states": 218,
+  "updates": 47164
+ },
+ {
+  "step": 180,
+  "day": 34,
+  "epsilon": 0.0361,
+  "deadline_pct": 55.076142131979694,
+  "decisions": {
+   "hot": 146,
+   "stay": 91,
+   "station": 39
+  },
+  "q_states": 218,
+  "updates": 47440
+ },
+ {
+  "step": 181,
+  "day": 6,
+  "epsilon": 0.0347,
+  "deadline_pct": 68.89460154241645,
+  "decisions": {
+   "hot": 175,
+   "stay": 57,
+   "station": 56
+  },
+  "q_states": 218,
+  "updates": 47728
+ },
+ {
+  "step": 182,
+  "day": 83,
+  "epsilon": 0.0332,
+  "deadline_pct": 56.55339805825243,
+  "decisions": {
+   "hot": 167,
+   "stay": 50,
+   "station": 27
+  },
+  "q_states": 218,
+  "updates": 47972
+ },
+ {
+  "step": 183,
+  "day": 73,
+  "epsilon": 0.0317,
+  "deadline_pct": 55.70291777188329,
+  "decisions": {
+   "hot": 181,
+   "stay": 48,
+   "station": 45
+  },
+  "q_states": 218,
+  "updates": 48246
+ },
+ {
+  "step": 184,
+  "day": 7,
+  "epsilon": 0.0303,
+  "deadline_pct": 59.424083769633505,
+  "decisions": {
+   "hot": 188,
+   "station": 37,
+   "stay": 54
+  },
+  "q_states": 218,
+  "updates": 48525
+ },
+ {
+  "step": 185,
+  "day": 13,
+  "epsilon": 0.0288,
+  "deadline_pct": 62.37373737373738,
+  "decisions": {
+   "hot": 186,
+   "stay": 48,
+   "station": 57
+  },
+  "q_states": 218,
+  "updates": 48816
+ },
+ {
+  "step": 186,
+  "day": 24,
+  "epsilon": 0.0273,
+  "deadline_pct": 60.204081632653065,
+  "decisions": {
+   "hot": 179,
+   "stay": 46,
+   "station": 56
+  },
+  "q_states": 218,
+  "updates": 49097
+ },
+ {
+  "step": 187,
+  "day": 1,
+  "epsilon": 0.0259,
+  "deadline_pct": 56.955380577427825,
+  "decisions": {
+   "hot": 176,
+   "stay": 68,
+   "station": 38
+  },
+  "q_states": 218,
+  "updates": 49379
+ },
+ {
+  "step": 188,
+  "day": 43,
+  "epsilon": 0.0244,
+  "deadline_pct": 58.868894601542415,
+  "decisions": {
+   "hot": 183,
+   "stay": 34,
+   "station": 43
+  },
+  "q_states": 218,
+  "updates": 49639
+ },
+ {
+  "step": 189,
+  "day": 9,
+  "epsilon": 0.0229,
+  "deadline_pct": 59.74683544303797,
+  "decisions": {
+   "hot": 184,
+   "stay": 63,
+   "station": 42
+  },
+  "q_states": 218,
+  "updates": 49928
+ },
+ {
+  "step": 190,
+  "day": 79,
+  "epsilon": 0.0215,
+  "deadline_pct": 55.55555555555556,
+  "decisions": {
+   "hot": 163,
+   "stay": 49,
+   "station": 74
+  },
+  "q_states": 218,
+  "updates": 50214
+ },
+ {
+  "step": 191,
+  "day": 87,
+  "epsilon": 0.02,
+  "deadline_pct": 57.702349869451695,
+  "decisions": {
+   "hot": 166,
+   "stay": 54,
+   "station": 66
+  },
+  "q_states": 218,
+  "updates": 50500
+ }
+]
